@@ -86,7 +86,7 @@ dpkg-deb --build --root-owner-group pkg "$deb_file"
 
 pushd /var/www/build/repo >/dev/null
 export GNUPGHOME=/var/www/build/signing
-# resolute only (renderd2 runs resolute); SC_DISTS="noble resolute" publishes elsewhere on demand.
+# resolute only (renderd2 runs resolute); noble's distribution was removed from the repository 2026-12-17.
 for dist in ${SC_DISTS:-resolute}; do
     if reprepro list "$dist" | grep -q "$package .*$package_version"; then
         echo "$dist: $package $package_version already published"
