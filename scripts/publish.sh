@@ -3,7 +3,7 @@
 # Downloads the pinned Martin release (MapLibre's tile server, its official Linux x86_64 glibc
 # build), checks it against SHA256.txt, packages its martin binary as the simply-cpp-martin .deb
 # and publishes it into the apt repo for resolute (SC_DISTS overrides). The .deb is the same
-# whichever build server packs it (deploy.sh defaults to build-noble; the repo is shared).
+# whichever build server packs it (deploy.sh defaults to build-resolute; the repo is shared).
 #
 # Run this in the directory deploy.sh synced it to (/var/www/build/sc-martin).
 
